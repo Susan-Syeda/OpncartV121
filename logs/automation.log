@@ -1,0 +1,189 @@
+03:01:57:011 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+03:01:57:064 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+03:01:57:171 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+03:01:57:174 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+03:01:57:180 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+03:01:57:272 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+03:01:57:276 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+03:01:57:280 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+03:01:57:413 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+03:01:57:419 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+03:01:57:423 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+03:01:57:500 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+03:01:57:504 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+03:01:57:509 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+03:01:57:618 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+03:01:57:622 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+03:01:57:626 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+03:01:57:761 [main] INFO  testCases.TC003_LoginDDT - *******Starting TC_003 LoginDDT *********
+03:02:11:606 [main] INFO  testCases.TC003_LoginDDT - *******Starting TC_003 LoginDDT *********
+03:02:23:160 [main] INFO  testCases.TC003_LoginDDT - *******Finished TC_003_LoginDDT********
+03:02:23:166 [main] INFO  testCases.TC003_LoginDDT - *******Starting TC_003 LoginDDT *********
+03:02:34:706 [main] INFO  testCases.TC003_LoginDDT - *******Finished TC_003_LoginDDT********
+03:02:34:714 [main] INFO  testCases.TC003_LoginDDT - *******Starting TC_003 LoginDDT *********
+03:02:53:301 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\dell\eclipse-workspace\OpncartV121\testng.xml"
+03:02:58:558 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\dell\eclipse-workspace\OpncartV121\testng.xml
+
+03:03:08:121 [main] INFO  testCases.tc001_AccountRegistrationTest - *****Starting TC001 AccountRegistrationTest ******
+03:03:10:306 [main] INFO  testCases.tc001_AccountRegistrationTest - *****Clicked on MyAccount Link ******
+03:03:11:974 [main] INFO  testCases.tc001_AccountRegistrationTest - *****Clicked on Register Link ******
+03:03:12:001 [main] INFO  testCases.tc001_AccountRegistrationTest - ******Providing customer details******
+03:03:17:079 [main] INFO  testCases.tc001_AccountRegistrationTest - *****Validating expected message ******
+03:03:17:361 [main] INFO  testCases.tc001_AccountRegistrationTest - *****Finished TC001 AccountRegistrationTest ******
+03:03:25:317 [main] INFO  testCases.TC002_LoginTest - ***** Starting TC_002 LoginTest ******
+03:03:31:832 [main] INFO  testCases.TC002_LoginTest - ******Finished TC_002_LoginTest********
+03:04:25:036 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\dell\eclipse-workspace\OpncartV121\testng.xml"
+03:04:36:397 [main] INFO  testCases.tc001_AccountRegistrationTest - *****Starting TC001 AccountRegistrationTest ******
+03:04:38:633 [main] INFO  testCases.tc001_AccountRegistrationTest - *****Clicked on MyAccount Link ******
+03:04:39:833 [main] INFO  testCases.tc001_AccountRegistrationTest - *****Clicked on Register Link ******
+03:04:39:845 [main] INFO  testCases.tc001_AccountRegistrationTest - ******Providing customer details******
+03:04:43:860 [main] INFO  testCases.tc001_AccountRegistrationTest - *****Validating expected message ******
+03:04:44:087 [main] INFO  testCases.tc001_AccountRegistrationTest - *****Finished TC001 AccountRegistrationTest ******
+03:04:50:819 [main] INFO  testCases.TC002_LoginTest - ***** Starting TC_002 LoginTest ******
+03:04:56:318 [main] INFO  testCases.TC002_LoginTest - ******Finished TC_002_LoginTest********
+03:05:49:087 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\dell\eclipse-workspace\OpncartV121\Master.xml"
+03:05:50:768 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\dell\eclipse-workspace\OpncartV121\Master.xml
+
+03:06:15:408 [TestNG-tests-1] INFO  testCases.tc001_AccountRegistrationTest - *****Starting TC001 AccountRegistrationTest ******
+03:06:15:521 [TestNG-tests-2] INFO  testCases.tc001_AccountRegistrationTest - *****Starting TC001 AccountRegistrationTest ******
+03:06:17:342 [TestNG-tests-1] INFO  testCases.tc001_AccountRegistrationTest - *****Clicked on MyAccount Link ******
+03:06:18:520 [TestNG-tests-2] INFO  testCases.tc001_AccountRegistrationTest - *****Clicked on MyAccount Link ******
+03:06:41:505 [TestNG-tests-3] INFO  testCases.tc001_AccountRegistrationTest - *****Starting TC001 AccountRegistrationTest ******
+03:07:12:919 [TestNG-tests-2] INFO  testCases.TC002_LoginTest - ***** Starting TC_002 LoginTest ******
+03:07:13:889 [TestNG-tests-1] INFO  testCases.TC002_LoginTest - ***** Starting TC_002 LoginTest ******
+03:08:31:878 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\dell\eclipse-workspace\OpncartV121\Master.xml"
+03:08:34:494 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\dell\eclipse-workspace\OpncartV121\Master.xml
+
+03:08:51:530 [TestNG-tests-1] INFO  testCases.tc001_AccountRegistrationTest - *****Starting TC001 AccountRegistrationTest ******
+03:08:51:568 [TestNG-tests-2] INFO  testCases.tc001_AccountRegistrationTest - *****Starting TC001 AccountRegistrationTest ******
+03:08:52:857 [TestNG-tests-1] INFO  testCases.tc001_AccountRegistrationTest - *****Clicked on MyAccount Link ******
+03:08:53:392 [TestNG-tests-2] INFO  testCases.tc001_AccountRegistrationTest - *****Clicked on MyAccount Link ******
+03:09:42:465 [TestNG-tests-1] INFO  testCases.TC002_LoginTest - ***** Starting TC_002 LoginTest ******
+03:09:56:071 [TestNG-tests-1] INFO  testCases.TC002_LoginTest - ******Finished TC_002_LoginTest********
+05:35:00:062 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\dell\eclipse-workspace\OpncartV121\Master.xml"
+05:35:00:823 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\dell\eclipse-workspace\OpncartV121\Master.xml
+
+05:35:10:123 [TestNG-tests-2] INFO  testCases.tc001_AccountRegistrationTest - *****Starting TC001 AccountRegistrationTest ******
+05:35:12:569 [TestNG-tests-1] INFO  testCases.tc001_AccountRegistrationTest - *****Starting TC001 AccountRegistrationTest ******
+05:35:12:783 [TestNG-tests-2] INFO  testCases.tc001_AccountRegistrationTest - *****Clicked on MyAccount Link ******
+05:35:13:048 [TestNG-tests-1] INFO  testCases.tc001_AccountRegistrationTest - *****Clicked on MyAccount Link ******
+05:35:19:282 [TestNG-tests-3] INFO  testCases.tc001_AccountRegistrationTest - *****Starting TC001 AccountRegistrationTest ******
+05:35:19:649 [TestNG-tests-3] INFO  testCases.tc001_AccountRegistrationTest - *****Clicked on MyAccount Link ******
+05:35:20:610 [TestNG-tests-3] INFO  testCases.tc001_AccountRegistrationTest - *****Clicked on Register Link ******
+05:35:20:618 [TestNG-tests-3] INFO  testCases.tc001_AccountRegistrationTest - ******Providing customer details******
+05:35:22:731 [TestNG-tests-3] INFO  testCases.tc001_AccountRegistrationTest - *****Validating expected message ******
+05:35:22:810 [TestNG-tests-3] INFO  testCases.tc001_AccountRegistrationTest - *****Finished TC001 AccountRegistrationTest ******
+05:35:39:170 [TestNG-tests-3] INFO  testCases.TC002_LoginTest - ***** Starting TC_002 LoginTest ******
+05:35:41:417 [TestNG-tests-3] INFO  testCases.TC002_LoginTest - ******Finished TC_002_LoginTest********
+05:37:03:629 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\dell\eclipse-workspace\OpncartV121\testng.xml"
+05:37:11:074 [main] INFO  testCases.tc001_AccountRegistrationTest - *****Starting TC001 AccountRegistrationTest ******
+05:37:11:863 [main] INFO  testCases.tc001_AccountRegistrationTest - *****Clicked on MyAccount Link ******
+05:37:12:902 [main] INFO  testCases.tc001_AccountRegistrationTest - *****Clicked on Register Link ******
+05:37:12:909 [main] INFO  testCases.tc001_AccountRegistrationTest - ******Providing customer details******
+05:37:14:817 [main] INFO  testCases.tc001_AccountRegistrationTest - *****Validating expected message ******
+05:37:14:895 [main] INFO  testCases.tc001_AccountRegistrationTest - *****Finished TC001 AccountRegistrationTest ******
+05:37:17:851 [main] INFO  testCases.TC002_LoginTest - ***** Starting TC_002 LoginTest ******
+05:37:20:029 [main] INFO  testCases.TC002_LoginTest - ******Finished TC_002_LoginTest********
+05:38:45:796 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\dell\eclipse-workspace\OpncartV121\grouping.xml"
+05:38:46:455 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\dell\eclipse-workspace\OpncartV121\grouping.xml
+
+05:38:50:456 [main] INFO  testCases.tc001_AccountRegistrationTest - *****Starting TC001 AccountRegistrationTest ******
+05:38:50:989 [main] INFO  testCases.tc001_AccountRegistrationTest - *****Clicked on MyAccount Link ******
+05:38:51:691 [main] INFO  testCases.tc001_AccountRegistrationTest - *****Clicked on Register Link ******
+05:38:51:695 [main] INFO  testCases.tc001_AccountRegistrationTest - ******Providing customer details******
+05:38:53:554 [main] INFO  testCases.tc001_AccountRegistrationTest - *****Validating expected message ******
+05:38:53:639 [main] INFO  testCases.tc001_AccountRegistrationTest - *****Finished TC001 AccountRegistrationTest ******
+05:38:56:801 [main] INFO  testCases.TC002_LoginTest - ***** Starting TC_002 LoginTest ******
+05:38:58:701 [main] INFO  testCases.TC002_LoginTest - ******Finished TC_002_LoginTest********
+06:00:07:886 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\dell\eclipse-workspace\OpncartV121\grouping.xml"
+06:00:08:527 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\dell\eclipse-workspace\OpncartV121\grouping.xml
+
+06:00:12:916 [main] INFO  testCases.tc001_AccountRegistrationTest - *****Starting TC001 AccountRegistrationTest ******
+06:00:13:443 [main] INFO  testCases.tc001_AccountRegistrationTest - *****Clicked on MyAccount Link ******
+06:00:14:252 [main] INFO  testCases.tc001_AccountRegistrationTest - *****Clicked on Register Link ******
+06:00:14:256 [main] INFO  testCases.tc001_AccountRegistrationTest - ******Providing customer details******
+06:00:16:146 [main] INFO  testCases.tc001_AccountRegistrationTest - *****Validating expected message ******
+06:00:16:227 [main] INFO  testCases.tc001_AccountRegistrationTest - *****Finished TC001 AccountRegistrationTest ******
+06:00:19:278 [main] INFO  testCases.TC002_LoginTest - ***** Starting TC_002 LoginTest ******
+06:00:21:651 [main] INFO  testCases.TC002_LoginTest - ******Finished TC_002_LoginTest********
+07:31:38:436 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\dell\eclipse-workspace\OpncartV121\Master.xml"
+07:31:47:586 [TestNG-tests-2] INFO  testCases.tc001_AccountRegistrationTest - *****Starting TC001 AccountRegistrationTest ******
+07:31:49:141 [TestNG-tests-1] INFO  testCases.tc001_AccountRegistrationTest - *****Starting TC001 AccountRegistrationTest ******
+07:31:50:148 [TestNG-tests-2] INFO  testCases.tc001_AccountRegistrationTest - *****Clicked on MyAccount Link ******
+07:31:50:525 [TestNG-tests-1] INFO  testCases.tc001_AccountRegistrationTest - *****Clicked on MyAccount Link ******
+07:31:54:500 [TestNG-tests-3] INFO  testCases.tc001_AccountRegistrationTest - *****Starting TC001 AccountRegistrationTest ******
+07:31:55:022 [TestNG-tests-3] INFO  testCases.tc001_AccountRegistrationTest - *****Clicked on MyAccount Link ******
+07:31:56:012 [TestNG-tests-3] INFO  testCases.tc001_AccountRegistrationTest - *****Clicked on Register Link ******
+07:31:56:018 [TestNG-tests-3] INFO  testCases.tc001_AccountRegistrationTest - ******Providing customer details******
+07:31:57:919 [TestNG-tests-3] INFO  testCases.tc001_AccountRegistrationTest - *****Validating expected message ******
+07:31:58:005 [TestNG-tests-3] INFO  testCases.tc001_AccountRegistrationTest - *****Finished TC001 AccountRegistrationTest ******
+07:32:12:838 [TestNG-tests-3] INFO  testCases.TC002_LoginTest - ***** Starting TC_002 LoginTest ******
+07:32:19:737 [TestNG-tests-1] INFO  testCases.TC002_LoginTest - ***** Starting TC_002 LoginTest ******
+07:32:21:691 [TestNG-tests-1] INFO  testCases.TC002_LoginTest - ******Finished TC_002_LoginTest********
+07:33:09:383 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\dell\eclipse-workspace\OpncartV121\Master.xml"
+07:33:16:751 [TestNG-tests-2] INFO  testCases.tc001_AccountRegistrationTest - *****Starting TC001 AccountRegistrationTest ******
+07:33:16:767 [TestNG-tests-1] INFO  testCases.tc001_AccountRegistrationTest - *****Starting TC001 AccountRegistrationTest ******
+07:33:17:202 [TestNG-tests-1] INFO  testCases.tc001_AccountRegistrationTest - *****Clicked on MyAccount Link ******
+07:33:17:445 [TestNG-tests-2] INFO  testCases.tc001_AccountRegistrationTest - *****Clicked on MyAccount Link ******
+07:33:23:809 [TestNG-tests-3] INFO  testCases.tc001_AccountRegistrationTest - *****Starting TC001 AccountRegistrationTest ******
+07:33:24:123 [TestNG-tests-3] INFO  testCases.tc001_AccountRegistrationTest - *****Clicked on MyAccount Link ******
+07:33:24:934 [TestNG-tests-3] INFO  testCases.tc001_AccountRegistrationTest - *****Clicked on Register Link ******
+07:33:24:939 [TestNG-tests-3] INFO  testCases.tc001_AccountRegistrationTest - ******Providing customer details******
+07:33:27:040 [TestNG-tests-3] INFO  testCases.tc001_AccountRegistrationTest - *****Validating expected message ******
+07:33:27:110 [TestNG-tests-3] INFO  testCases.tc001_AccountRegistrationTest - *****Finished TC001 AccountRegistrationTest ******
+07:33:41:955 [TestNG-tests-3] INFO  testCases.TC002_LoginTest - ***** Starting TC_002 LoginTest ******
+07:33:44:519 [TestNG-tests-3] INFO  testCases.TC002_LoginTest - ******Finished TC_002_LoginTest********
+07:34:22:523 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\dell\eclipse-workspace\OpncartV121\testng.xml"
+07:34:23:463 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\dell\eclipse-workspace\OpncartV121\testng.xml
+
+07:34:27:769 [main] INFO  testCases.tc001_AccountRegistrationTest - *****Starting TC001 AccountRegistrationTest ******
+07:34:28:514 [main] INFO  testCases.tc001_AccountRegistrationTest - *****Clicked on MyAccount Link ******
+07:34:29:245 [main] INFO  testCases.tc001_AccountRegistrationTest - *****Clicked on Register Link ******
+07:34:29:249 [main] INFO  testCases.tc001_AccountRegistrationTest - ******Providing customer details******
+07:34:31:178 [main] INFO  testCases.tc001_AccountRegistrationTest - *****Validating expected message ******
+07:34:31:252 [main] INFO  testCases.tc001_AccountRegistrationTest - *****Finished TC001 AccountRegistrationTest ******
+07:34:34:156 [main] INFO  testCases.TC002_LoginTest - ***** Starting TC_002 LoginTest ******
+07:34:36:775 [main] INFO  testCases.TC002_LoginTest - ******Finished TC_002_LoginTest********
+07:35:53:329 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\dell\eclipse-workspace\OpncartV121\testng.xml"
+07:35:57:871 [main] INFO  testCases.tc001_AccountRegistrationTest - *****Starting TC001 AccountRegistrationTest ******
+07:35:58:617 [main] INFO  testCases.tc001_AccountRegistrationTest - *****Clicked on MyAccount Link ******
+07:35:59:339 [main] INFO  testCases.tc001_AccountRegistrationTest - *****Clicked on Register Link ******
+07:35:59:343 [main] INFO  testCases.tc001_AccountRegistrationTest - ******Providing customer details******
+07:36:01:229 [main] INFO  testCases.tc001_AccountRegistrationTest - *****Validating expected message ******
+07:36:01:325 [main] INFO  testCases.tc001_AccountRegistrationTest - *****Finished TC001 AccountRegistrationTest ******
+07:36:04:355 [main] INFO  testCases.TC002_LoginTest - ***** Starting TC_002 LoginTest ******
+07:36:06:720 [main] INFO  testCases.TC002_LoginTest - ******Finished TC_002_LoginTest********
+07:36:37:950 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\dell\eclipse-workspace\OpncartV121\testng.xml"
+07:36:42:162 [main] INFO  testCases.tc001_AccountRegistrationTest - *****Starting TC001 AccountRegistrationTest ******
+07:36:42:382 [main] INFO  testCases.tc001_AccountRegistrationTest - *****Clicked on MyAccount Link ******
+07:36:43:032 [main] INFO  testCases.tc001_AccountRegistrationTest - *****Clicked on Register Link ******
+07:36:43:037 [main] INFO  testCases.tc001_AccountRegistrationTest - ******Providing customer details******
+07:36:44:936 [main] INFO  testCases.tc001_AccountRegistrationTest - *****Validating expected message ******
+07:36:45:028 [main] INFO  testCases.tc001_AccountRegistrationTest - *****Finished TC001 AccountRegistrationTest ******
+07:36:48:042 [main] INFO  testCases.TC002_LoginTest - ***** Starting TC_002 LoginTest ******
+07:36:50:466 [main] INFO  testCases.TC002_LoginTest - ******Finished TC_002_LoginTest********
+03:40:40:552 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\dell\eclipse-workspace\OpncartV121\testng.xml"
+03:40:47:970 [main] INFO  testCases.tc001_AccountRegistrationTest - *****Starting TC001 AccountRegistrationTest ******
+03:40:48:158 [main] INFO  testCases.tc001_AccountRegistrationTest - *****Clicked on MyAccount Link ******
+03:40:48:839 [main] INFO  testCases.tc001_AccountRegistrationTest - *****Clicked on Register Link ******
+03:40:48:848 [main] INFO  testCases.tc001_AccountRegistrationTest - ******Providing customer details******
+03:40:50:607 [main] INFO  testCases.tc001_AccountRegistrationTest - *****Validating expected message ******
+03:40:50:683 [main] INFO  testCases.tc001_AccountRegistrationTest - *****Finished TC001 AccountRegistrationTest ******
+03:40:53:393 [main] INFO  testCases.TC002_LoginTest - ***** Starting TC_002 LoginTest ******
+03:40:55:755 [main] INFO  testCases.TC002_LoginTest - ******Finished TC_002_LoginTest********
+03:43:31:236 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\dell\eclipse-workspace\OpncartV121\testng.xml"
+03:43:41:494 [main] INFO  testCases.tc001_AccountRegistrationTest - *****Starting TC001 AccountRegistrationTest ******
+03:43:44:053 [main] INFO  testCases.tc001_AccountRegistrationTest - *****Clicked on MyAccount Link ******
+03:43:45:616 [main] INFO  testCases.tc001_AccountRegistrationTest - *****Clicked on Register Link ******
+03:43:45:628 [main] INFO  testCases.tc001_AccountRegistrationTest - ******Providing customer details******
+03:43:50:279 [main] INFO  testCases.tc001_AccountRegistrationTest - *****Validating expected message ******
+03:43:50:510 [main] INFO  testCases.tc001_AccountRegistrationTest - *****Finished TC001 AccountRegistrationTest ******
+03:43:57:494 [main] INFO  testCases.TC002_LoginTest - ***** Starting TC_002 LoginTest ******
+03:44:04:328 [main] INFO  testCases.TC002_LoginTest - ******Finished TC_002_LoginTest********
